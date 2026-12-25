@@ -487,7 +487,7 @@ body{isolation:isolate;background:#060b12}#ovyns-fx{position:fixed;inset:0;width
 
 <div class="ca-banner">
   <span class="ca-label">$OOBLU contract (Solana):</span>
-  <code id="ca-code">TBA</code>
+  <code id="ca-code">BBCyz5JxUtWGjfx1pPVrDwvcJmKBErSyihAGhiY7pump</code>
 </div>
 
 
@@ -1953,7 +1953,7 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
 <script>
 (function () {
   const CONFIG = {
-    ca: '',   // left empty until the real one is live (live module stays in mock mode)
+    ca: 'BBCyz5JxUtWGjfx1pPVrDwvcJmKBErSyihAGhiY7pump',
     refreshSeconds: 30,
     binCount: 256,
   };
@@ -2273,10 +2273,9 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
   }
 
   // ---- update CA banner with real address + copy button ----
-  function updateCABanner(ca, market) {
+  function updateCABanner(ca) {
     const banner = document.querySelector('.ca-banner');
     if (!banner) return;
-    const short = ca.length > 12 ? `${ca.slice(0, 6)}…${ca.slice(-6)}` : ca;
     banner.innerHTML =
       `<span class="ca-label">$OOBLU contract (Solana):</span>` +
       `<code id="ca-code">${ca}</code>` +
@@ -2701,7 +2700,7 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
       renderMindCharts(market, inf);
       renderDiagnosticsCharts(market, inf);
       renderSurprisesTable(inf);
-      updateCABanner(CONFIG.ca, market);
+      toolbar.style.display = 'none';
     } catch (e) {
       console.warn('OOBLU live mode failed:', e);
     }
@@ -2713,6 +2712,10 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
   const toolbar = document.createElement('div');
   toolbar.className = 'demo-toolbar';
   toolbar.innerHTML = '<span><i class="demo-dot"></i> OOBLU · DEMO DATA</span><span id="demo-price"></span><span id="demo-status" class="demo-status"></span>';
+  if (CONFIG.ca) {
+    updateCABanner(CONFIG.ca);
+    toolbar.textContent = 'OOBLU · Waiting for live Solana market data';
+  }
   document.querySelector('.ca-banner').after(toolbar);
   function tickDemo(){
     if(CONFIG.ca || demo.paused || document.hidden)return;
