@@ -6,27 +6,30 @@
 <title>OOBLU · probability is the logic of science</title>
 <link rel="icon" type="image/png" href="OOBLU.png" />
 <link rel="apple-touch-icon" href="OOBLU.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" />
 <style>
   :root {
-    --bg: #000000;
-    --surface: #1f1d18;
-    --surface-2: #26241e;
+    --bg: #060b12;
+    --surface: #101d2b;
+    --surface-2: #152639;
     --border: rgba(255,255,255,0.08);
     --border-strong: rgba(255,255,255,0.18);
-    --text: #ededea;
-    --text-2: #a8a69e;
-    --text-3: #6c6a64;
-    --success: #5dcaa5;
-    --success-bg: rgba(93,202,165,0.12);
-    --danger: #f09595;
-    --danger-bg: rgba(240,149,149,0.12);
-    --info-bg: rgba(255,225,77,0.08);
-    --info-border: rgba(255,225,77,0.3);
-    --info-text: #ffe14d;
-    --accent: #ededea;
-    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-    --serif: "EB Garamond", Georgia, "Times New Roman", serif;
+    --text: #f1f7ff;
+    --text-2: #a7bdd1;
+    --text-3: #819ab1;
+    --success: #43d4ff;
+    --success-bg: rgba(67,212,255,0.12);
+    --danger: #ffd54d;
+    --danger-bg: rgba(255,213,77,0.12);
+    --info-bg: rgba(255,213,77,0.08);
+    --info-border: rgba(255,213,77,0.3);
+    --info-text: #ffd54d;
+    --accent: #43d4ff;
+    --highlight: #ffd54d;
+    --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --sans: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
   }
   * { box-sizing: border-box; }
   html, body {
@@ -103,7 +106,7 @@
     overflow-y: auto;
   }
   .logo {
-    font-family: var(--serif);
+    font-family: var(--sans);
     font-size: 24px;
     margin-bottom: 1.5rem;
     color: var(--text);
@@ -139,9 +142,9 @@
     animation: mind-pulse 2.2s ease-out infinite;
   }
   @keyframes mind-pulse {
-    0%   { box-shadow: 0 0 0 0 rgba(255,225,77,0.55); }
-    70%  { box-shadow: 0 0 0 7px rgba(255,225,77,0); }
-    100% { box-shadow: 0 0 0 0 rgba(255,225,77,0); }
+    0%   { box-shadow: 0 0 0 0 rgba(255,213,77,0.55); }
+    70%  { box-shadow: 0 0 0 7px rgba(255,213,77,0); }
+    100% { box-shadow: 0 0 0 0 rgba(255,213,77,0); }
   }
 
   .nav-section { margin-bottom: 1.5rem; }
@@ -250,7 +253,7 @@
     border-left: 2px solid var(--border-strong);
     color: var(--text-2);
     font-size: 14px;
-    font-family: var(--serif);
+    font-family: var(--sans);
   }
   .quote-author {
     display: block;
@@ -291,7 +294,7 @@
     margin-bottom: 4px;
   }
 
-  .essay { max-width: 680px; font-family: var(--serif); font-size: 17px; line-height: 1.85; color: var(--text); }
+  .essay { max-width: 680px; font-family: var(--sans); font-size: 17px; line-height: 1.85; color: var(--text); }
   .essay h2 {
     font-family: var(--sans);
     font-style: italic;
@@ -393,7 +396,7 @@
   }
   .rule-block .rule-formula {
     display: inline-block;
-    font-family: var(--serif);
+    font-family: var(--sans);
     font-size: 28px;
     padding: 1.5rem 2.5rem;
     background: transparent;
@@ -427,7 +430,7 @@
   }
   pre.code .c { color: var(--text-3); font-style: italic; }
   pre.code .k { color: var(--info-text); }
-  pre.code .s { color: #c9b89a; }
+  pre.code .s { color: #9adfff; }
 
   .surprise-row {
     display: grid;
@@ -460,16 +463,26 @@
   }
 </style>
 <style>
-.logo {display:flex!important;align-items:center;gap:12px;overflow:hidden}.logo-img{width:76px!important;height:76px!important;object-fit:cover;transform:scale(1.35)}.brand-name{font-size:23px;font-weight:650;letter-spacing:3px}.demo-toolbar{display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:12px 24px;background:#17150b;border-bottom:1px solid #63521c;color:#ffe14d;font:12px var(--mono)}.demo-toolbar button{color:#ffe14d;background:#292414;border:1px solid #685a27;border-radius:6px;padding:7px 14px;cursor:pointer}.demo-toolbar .demo-status{margin-left:auto}.metric-value{font-variant-numeric:tabular-nums}svg{overflow:visible}.demo-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#ffe14d;box-shadow:0 0 12px #ffc400;animation:demoPulse 1.5s infinite}@keyframes demoPulse{50%{opacity:.35}}@media(prefers-reduced-motion:reduce){.demo-dot{animation:none}}
+.logo {display:flex!important;align-items:center;gap:12px;overflow:hidden}.logo-img{width:76px!important;height:76px!important;object-fit:cover;transform:scale(1.35)}.brand-name{font-size:23px;font-weight:650;letter-spacing:3px}.demo-toolbar{display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:12px 24px;background:#17150b;border-bottom:1px solid #63521c;color:#ffd54d;font:12px var(--mono)}.demo-toolbar button{color:#ffd54d;background:#292414;border:1px solid #685a27;border-radius:6px;padding:7px 14px;cursor:pointer}.demo-toolbar .demo-status{margin-left:auto}.metric-value{font-variant-numeric:tabular-nums}svg{overflow:visible}.demo-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#ffd54d;box-shadow:0 0 12px #ffc400;animation:demoPulse 1.5s infinite}@keyframes demoPulse{50%{opacity:.35}}@media(prefers-reduced-motion:reduce){.demo-dot{animation:none}}
 </style><style id="ovyns-fx-style">
-body{isolation:isolate;background:#030403}#ovyns-fx{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 82% 18%,#32250655,transparent 48%),radial-gradient(ellipse at 10% 80%,#16342b33,transparent 40%),#030403}.layout{background:linear-gradient(90deg,rgba(3,4,3,.75),rgba(3,4,3,.55));border-left:1px solid #ffe14d12;border-right:1px solid #ffe14d12}.card{background:linear-gradient(135deg,rgba(31,29,24,.94),rgba(12,14,12,.92))!important;border-color:#ffe14d25!important;box-shadow:0 8px 36px #0006,inset 0 1px #ffe14d09;transition:border-color .3s,box-shadow .3s}.card:hover{border-color:#ffe14d66!important;box-shadow:0 0 28px #ffc4000c,inset 0 1px #ffe14d18}.sidebar{background:rgba(3,4,3,.65)}h1{text-shadow:0 0 36px #ffe14d18}.brand-name{color:#fff4bb;text-shadow:0 0 18px #ffcc0044}.nav-section a.active{box-shadow:inset 2px 0 #ffe14d,0 0 24px #ffe14d08}.ca-banner,.demo-toolbar{background:rgba(20,18,6,.96)}#fx-toggle{position:fixed;right:18px;bottom:18px;z-index:20;border:1px solid #ffe14d55;background:#101109ed;color:#ffe8a4;border-radius:20px;padding:9px 15px;font:11px ui-monospace,monospace;letter-spacing:1px;cursor:pointer;box-shadow:0 0 25px #ffc40014}@media(max-width:700px){#fx-toggle{bottom:10px;right:10px;font-size:10px}.layout{background:#030403aa}}
+body{isolation:isolate;background:#060b12}#ovyns-fx{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 82% 18%,#392d0e55,transparent 48%),radial-gradient(ellipse at 10% 80%,#0b375633,transparent 40%),#060b12}.layout{background:linear-gradient(90deg,rgba(6,11,18,.75),rgba(6,11,18,.55));border-left:1px solid #ffd54d12;border-right:1px solid #ffd54d12}.card{background:linear-gradient(135deg,rgba(16,29,43,.94),rgba(8,17,28,.92))!important;border-color:#ffd54d25!important;box-shadow:0 8px 36px #0006,inset 0 1px #ffd54d09;transition:border-color .3s,box-shadow .3s}.card:hover{border-color:#ffd54d66!important;box-shadow:0 0 28px #ffc4000c,inset 0 1px #ffd54d18}.sidebar{background:rgba(6,11,18,.65)}h1{text-shadow:0 0 36px #ffd54d18}.brand-name{color:#fff4bb;text-shadow:0 0 18px #ffcc0044}.nav-section a.active{box-shadow:inset 2px 0 #ffd54d,0 0 24px #ffd54d08}.ca-banner,.demo-toolbar{background:rgba(20,18,6,.96)}#fx-toggle{position:fixed;right:18px;bottom:18px;z-index:20;border:1px solid #ffd54d55;background:#0a1421ed;color:#ffe8a4;border-radius:20px;padding:9px 15px;font:11px ui-monospace,monospace;letter-spacing:1px;cursor:pointer;box-shadow:0 0 25px #ffc40014}@media(max-width:700px){#fx-toggle{bottom:10px;right:10px;font-size:10px}.layout{background:#060b12aa}}
 </style><style id="ovyns-brand-layout">
 .sidebar .logo{display:flex!important;align-items:center;justify-content:flex-start;gap:10px;width:100%;min-width:0;overflow:visible;margin:0 0 24px;padding:0;border:0;font-style:normal;letter-spacing:normal;line-height:1;text-decoration:none}
 .sidebar .logo-img{display:block;width:62px!important;height:62px!important;flex:0 0 62px;object-fit:contain;transform:none!important;margin:0;border-radius:12px}
 .sidebar .brand-name{display:block;flex:0 0 auto;font-family:var(--sans);font-size:22px;font-weight:700;font-style:normal;line-height:1.2;letter-spacing:1.5px;color:#fff1b0;text-shadow:0 0 18px #ffcc0026;white-space:nowrap}
 .sidebar .mind-status{margin:0 0 24px;gap:8px;font-size:10px}
 @media(max-width:700px){.sidebar .logo{width:auto;margin-bottom:12px}.sidebar .logo-img{width:48px!important;height:48px!important;flex-basis:48px}.sidebar .brand-name{font-size:21px}}
-</style></head>
+</style><style>
+  .brand-name { color: var(--accent); font-style: normal; font-weight: 700; }
+  .logo { font-style: normal; }
+  h1 { font-weight: 700; }
+  .nav-section li a.active { color: var(--accent); font-weight: 600; }
+  .nav-section li a.active::before { background: var(--accent); }
+  .card { border-color: rgba(67, 212, 255, 0.18); }
+  .metric-val { font-variant-numeric: tabular-nums; }
+  :focus-visible { outline: 2px solid var(--highlight); outline-offset: 3px; }
+</style>
+</head>
 <body>
 
 <div class="ca-banner">
@@ -608,7 +621,7 @@ body{isolation:isolate;background:#030403}#ovyns-fx{position:fixed;inset:0;width
 
         <p>The theorem is one line.</p>
 
-        <pre class="code" style="font-family: var(--serif); font-size: 18px; padding: 1.5rem; text-align: center; background: transparent;">P(H | E)  =  P(E | H) · P(H) / P(E)</pre>
+        <pre class="code" style="font-family: var(--sans); font-size: 18px; padding: 1.5rem; text-align: center; background: transparent;">P(H | E)  =  P(E | H) · P(H) / P(E)</pre>
 
         <p>Read out: the probability of a hypothesis (H) <em>given</em> new evidence (E) equals the probability you'd see that evidence if the hypothesis were true, times your prior probability of the hypothesis, divided by the total probability of the evidence. In our context, the hypothesis is <em>"the fair price of this token is X"</em> and the evidence is <em>"someone just traded a swap at price Y in size Z"</em>. The protocol applies this rule to every active hypothesis after every swap, then rescales the probabilities so they add up to one.</p>
 
@@ -738,7 +751,7 @@ body{isolation:isolate;background:#030403}#ovyns-fx{position:fixed;inset:0;width
           if (window.__onsnesMindRendered) return;
           window.__onsnesMindRendered = true;
 
-          const C_LINE = '#ffe14d', C_LINE2 = '#a8a69e', C_BG = '#26241e', C_GRID = 'rgba(255,255,255,0.06)', C_TXT = '#6c6a64', C_OK = '#5dcaa5', C_WARN = '#ffe14d', C_BAD = '#f09595';
+          const C_LINE = '#ffd54d', C_LINE2 = '#a7bdd1', C_BG = '#152639', C_GRID = 'rgba(255,255,255,0.06)', C_TXT = '#819ab1', C_OK = '#43d4ff', C_WARN = '#ffd54d', C_BAD = '#ffd54d';
 
           // deterministic PRNG so mock charts look identical across refreshes
           let _s = 42; const rng = () => { _s = (_s * 9301 + 49297) % 233280; return _s / 233280; };
@@ -775,10 +788,10 @@ body{isolation:isolate;background:#030403}#ovyns-fx{position:fixed;inset:0;width
             const mapX = ML + mapIdx * bw + bw * 0.5;
             const axis = `<line x1="${ML}" y1="${H - MB}" x2="${W - MR}" y2="${H - MB}" stroke="${C_GRID}" stroke-width="0.5"/>`;
             const mapLine = `<line x1="${mapX.toFixed(2)}" y1="${MT}" x2="${mapX.toFixed(2)}" y2="${H - MB}" stroke="${C_LINE}" stroke-width="1" stroke-dasharray="2 3" opacity="0.6"/>`;
-            const mapLabel = `<text x="${mapX.toFixed(2)}" y="${MT + 10}" fill="${C_LINE}" font-family="ui-monospace,monospace" font-size="10" text-anchor="middle">MAP</text>`;
-            const xL = `<text x="${ML}" y="${H - 8}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="10">0.0010</text>`;
-            const xR = `<text x="${W - MR}" y="${H - 8}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="10" text-anchor="end">0.0030</text>`;
-            const yL = `<text x="6" y="${MT + 10}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="10">P</text>`;
+            const mapLabel = `<text x="${mapX.toFixed(2)}" y="${MT + 10}" fill="${C_LINE}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="middle">MAP</text>`;
+            const xL = `<text x="${ML}" y="${H - 8}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10">0.0010</text>`;
+            const xR = `<text x="${W - MR}" y="${H - 8}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="end">0.0030</text>`;
+            const yL = `<text x="6" y="${MT + 10}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10">P</text>`;
             svg.innerHTML = axis + bars + mapLine + mapLabel + xL + xR + yL;
           })();
 
@@ -805,8 +818,8 @@ body{isolation:isolate;background:#030403}#ovyns-fx{position:fixed;inset:0;width
               poly += `${x},${y} `; area += `L ${x},${y} `;
             }
             area += `L ${xAt(N - 1).toFixed(1)},${(H - MB).toFixed(1)} Z`;
-            const grid = [8.0, 7.83, 7.5].map(v => `<line x1="${ML}" y1="${yAt(v)}" x2="${W - MR}" y2="${yAt(v)}" stroke="${C_GRID}" stroke-width="0.5"/><text x="${ML - 6}" y="${yAt(v) + 3}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="10" text-anchor="end">${v.toFixed(2)}</text>`).join('');
-            const refH0 = `<text x="${W - MR}" y="${yAt(8.0) - 4}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="9" text-anchor="end">H₀ = 8.00</text>`;
+            const grid = [8.0, 7.83, 7.5].map(v => `<line x1="${ML}" y1="${yAt(v)}" x2="${W - MR}" y2="${yAt(v)}" stroke="${C_GRID}" stroke-width="0.5"/><text x="${ML - 6}" y="${yAt(v) + 3}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="end">${v.toFixed(2)}</text>`).join('');
+            const refH0 = `<text x="${W - MR}" y="${yAt(8.0) - 4}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="9" text-anchor="end">H₀ = 8.00</text>`;
             svg.innerHTML = grid + `<path d="${area}" fill="${C_LINE}" opacity="0.10"/>` + `<polyline points="${poly.trim()}" fill="none" stroke="${C_LINE}" stroke-width="1.3"/>` + refH0;
           })();
 
@@ -832,7 +845,7 @@ body{isolation:isolate;background:#030403}#ovyns-fx{position:fixed;inset:0;width
               mktDots += `<circle cx="${xAt(i).toFixed(1)}" cy="${yAt(mkt[i]).toFixed(1)}" r="1.8" fill="${C_LINE2}" opacity="0.85"/>`;
             }
             const axis = `<line x1="${ML}" y1="${H - MB}" x2="${W - MR}" y2="${H - MB}" stroke="${C_GRID}" stroke-width="0.5"/>`;
-            const legend = `<g font-family="ui-monospace,monospace" font-size="10">
+            const legend = `<g font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10">
               <line x1="${W - MR - 130}" y1="${MT + 8}" x2="${W - MR - 115}" y2="${MT + 8}" stroke="${C_LINE}" stroke-width="1.3"/><text x="${W - MR - 110}" y="${MT + 11}" fill="${C_TXT}">MAP</text>
               <circle cx="${W - MR - 65}" cy="${MT + 8}" r="2" fill="${C_LINE2}"/><text x="${W - MR - 55}" y="${MT + 11}" fill="${C_TXT}">market</text>
             </g>`;
@@ -888,7 +901,7 @@ body{isolation:isolate;background:#030403}#ovyns-fx{position:fixed;inset:0;width
               g += `<rect x="${xAt(i).toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" fill="${c}" opacity="0.75"/>`;
             }
             const axis = `<line x1="${ML}" y1="${H - MB}" x2="${W - MR}" y2="${H - MB}" stroke="${C_GRID}" stroke-width="0.5"/>`;
-            const yMax = `<text x="${ML - 6}" y="${MT + 10}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="10" text-anchor="end">${max.toFixed(2)}</text>`;
+            const yMax = `<text x="${ML - 6}" y="${MT + 10}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="end">${max.toFixed(2)}</text>`;
             svg.innerHTML = axis + g + yMax;
           })();
 
@@ -907,8 +920,8 @@ body{isolation:isolate;background:#030403}#ovyns-fx{position:fixed;inset:0;width
             }
             const bg = arc(a0, a1, C_BG, 12);
             const fg = arc(a0, a, C_LINE, 12);
-            const label = `<text x="${cx}" y="${cy + 4}" fill="${C_LINE}" font-family="ui-monospace,monospace" font-size="28" text-anchor="middle">2.1%</text>` +
-                          `<text x="${cx}" y="${cy + 28}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="11" text-anchor="middle">adolescent</text>`;
+            const label = `<text x="${cx}" y="${cy + 4}" fill="${C_LINE}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="28" text-anchor="middle">2.1%</text>` +
+                          `<text x="${cx}" y="${cy + 28}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" text-anchor="middle">adolescent</text>`;
             svg.innerHTML = bg + fg + label;
           })();
         })();
@@ -1029,9 +1042,9 @@ body{isolation:isolate;background:#030403}#ovyns-fx{position:fixed;inset:0;width
           if (window.__onsnesSelfCorrectRendered) return;
           window.__onsnesSelfCorrectRendered = true;
 
-          const C_LINE = '#ffe14d', C_LINE2 = '#a8a69e', C_BG = '#26241e',
-                C_GRID = 'rgba(255,255,255,0.06)', C_TXT = '#6c6a64',
-                C_OK = '#5dcaa5', C_BAD = '#f09595';
+          const C_LINE = '#ffd54d', C_LINE2 = '#a7bdd1', C_BG = '#152639',
+                C_GRID = 'rgba(255,255,255,0.06)', C_TXT = '#819ab1',
+                C_OK = '#43d4ff', C_BAD = '#ffd54d';
 
           // 1 — recovery curve (avg + band)
           (function () {
@@ -1058,14 +1071,14 @@ body{isolation:isolate;background:#030403}#ovyns-fx{position:fixed;inset:0;width
             for (let i = 0; i < N; i++) line += `${xAt(i).toFixed(1)},${yAt(mean[i]).toFixed(1)} `;
             const grid = [0.0, 0.10, 0.20].map(v =>
               `<line x1="${ML}" y1="${yAt(v)}" x2="${W - MR}" y2="${yAt(v)}" stroke="${C_GRID}" stroke-width="0.5"/>` +
-              `<text x="${ML - 6}" y="${yAt(v) + 3}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="10" text-anchor="end">${v.toFixed(2)}</text>`
+              `<text x="${ML - 6}" y="${yAt(v) + 3}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="end">${v.toFixed(2)}</text>`
             ).join('');
             const zero = `<line x1="${ML}" y1="${yAt(0)}" x2="${W - MR}" y2="${yAt(0)}" stroke="${C_OK}" stroke-width="1" stroke-dasharray="3 4" opacity="0.6"/>`;
             const surpriseMark = `<line x1="${xAt(0)}" y1="${MT}" x2="${xAt(0)}" y2="${H - MB}" stroke="${C_BAD}" stroke-width="1" stroke-dasharray="2 3" opacity="0.5"/>` +
-              `<text x="${xAt(0) + 4}" y="${MT + 10}" fill="${C_BAD}" font-family="ui-monospace,monospace" font-size="10">surprise</text>`;
+              `<text x="${xAt(0) + 4}" y="${MT + 10}" fill="${C_BAD}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10">surprise</text>`;
             const xLabels = [0, 10, 20, 30].map(k => {
               const x = xAt(Math.min(k, N - 1));
-              return `<text x="${x}" y="${H - 8}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="10" text-anchor="middle">t+${k}</text>`;
+              return `<text x="${x}" y="${H - 8}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="middle">t+${k}</text>`;
             }).join('');
             svg.innerHTML = grid + zero + surpriseMark +
               `<path d="${band}" fill="${C_LINE}" opacity="0.14"/>` +
@@ -1103,10 +1116,10 @@ body{isolation:isolate;background:#030403}#ovyns-fx{position:fixed;inset:0;width
               cells += `<rect x="${x.toFixed(2)}" y="${top}" width="${cellW.toFixed(2)}" height="${(bot - top).toFixed(2)}" fill="rgb(${r},${g},${b})" opacity="${(0.15 + 0.85 * a).toFixed(2)}"/>`;
             }
             // legend axis
-            const xL = `<text x="${ML}" y="${H - 18}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="10">0.0010</text>`;
-            const xR = `<text x="${W - MR}" y="${H - 18}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="10" text-anchor="end">0.0030</text>`;
-            const palePale = `<text x="${ML}" y="${MT - 14}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="10">unseen</text>`;
-            const dark = `<text x="${W - MR}" y="${MT - 14}" fill="${C_LINE}" font-family="ui-monospace,monospace" font-size="10" text-anchor="end">most-learned region</text>`;
+            const xL = `<text x="${ML}" y="${H - 18}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10">0.0010</text>`;
+            const xR = `<text x="${W - MR}" y="${H - 18}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="end">0.0030</text>`;
+            const palePale = `<text x="${ML}" y="${MT - 14}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10">unseen</text>`;
+            const dark = `<text x="${W - MR}" y="${MT - 14}" fill="${C_LINE}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="end">most-learned region</text>`;
             const axis = `<line x1="${ML}" y1="${bot + 1}" x2="${W - MR}" y2="${bot + 1}" stroke="${C_GRID}" stroke-width="0.5"/>`;
             svg.innerHTML = cells + axis + xL + xR + palePale + dark;
           })();
@@ -1135,11 +1148,11 @@ body{isolation:isolate;background:#030403}#ovyns-fx{position:fixed;inset:0;width
             const grid = [0, 0.25, 0.5, 0.75, 1].map(v =>
               `<line x1="${xAt(v)}" y1="${MT}" x2="${xAt(v)}" y2="${H - MB}" stroke="${C_GRID}" stroke-width="0.5"/>` +
               `<line x1="${ML}" y1="${yAt(v)}" x2="${W - MR}" y2="${yAt(v)}" stroke="${C_GRID}" stroke-width="0.5"/>` +
-              `<text x="${xAt(v)}" y="${H - 8}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="9" text-anchor="middle">${v.toFixed(2)}</text>` +
-              (v === 0 ? '' : `<text x="${ML - 6}" y="${yAt(v) + 3}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="9" text-anchor="end">${v.toFixed(2)}</text>`)
+              `<text x="${xAt(v)}" y="${H - 8}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="9" text-anchor="middle">${v.toFixed(2)}</text>` +
+              (v === 0 ? '' : `<text x="${ML - 6}" y="${yAt(v) + 3}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="9" text-anchor="end">${v.toFixed(2)}</text>`)
             ).join('');
-            const xLab = `<text x="${(ML + W - MR) / 2}" y="${H + 4}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="10" text-anchor="middle">stated confidence</text>`;
-            const yLab = `<text transform="translate(10 ${(MT + H - MB) / 2}) rotate(-90)" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="10" text-anchor="middle">actual frequency</text>`;
+            const xLab = `<text x="${(ML + W - MR) / 2}" y="${H + 4}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="middle">stated confidence</text>`;
+            const yLab = `<text transform="translate(10 ${(MT + H - MB) / 2}) rotate(-90)" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="middle">actual frequency</text>`;
             svg.innerHTML = grid + diag + `<polyline points="${line.trim()}" fill="none" stroke="${C_LINE}" stroke-width="1.4"/>` + yLab;
           })();
 
@@ -1177,9 +1190,9 @@ body{isolation:isolate;background:#030403}#ovyns-fx{position:fixed;inset:0;width
             const axis = `<line x1="${ML}" y1="${H - MB}" x2="${W - MR}" y2="${H - MB}" stroke="${C_GRID}" stroke-width="0.5"/>`;
             const dot = `<circle cx="${lastX.toFixed(1)}" cy="${lastY.toFixed(1)}" r="4.5" fill="${C_OK}" stroke="${C_BG}" stroke-width="1.5"/>` +
                         `<line x1="${lastX.toFixed(1)}" y1="${MT}" x2="${lastX.toFixed(1)}" y2="${H - MB}" stroke="${C_OK}" stroke-width="0.8" stroke-dasharray="2 3" opacity="0.55"/>` +
-                        `<text x="${lastX.toFixed(1) + 6}" y="${MT + 11}" fill="${C_OK}" font-family="ui-monospace,monospace" font-size="10">last swap</text>`;
-            const xL = `<text x="${ML}" y="${H - 8}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="10">0.0010</text>`;
-            const xR = `<text x="${W - MR}" y="${H - 8}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="10" text-anchor="end">0.0030</text>`;
+                        `<text x="${lastX.toFixed(1) + 6}" y="${MT + 11}" fill="${C_OK}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10">last swap</text>`;
+            const xL = `<text x="${ML}" y="${H - 8}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10">0.0010</text>`;
+            const xR = `<text x="${W - MR}" y="${H - 8}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="end">0.0030</text>`;
             svg.innerHTML = axis +
               `<path d="${area}" fill="${C_LINE}" opacity="0.12"/>` +
               `<polyline points="${line.trim()}" fill="none" stroke="${C_LINE}" stroke-width="1.3"/>` +
@@ -1204,41 +1217,41 @@ body{isolation:isolate;background:#030403}#ovyns-fx{position:fixed;inset:0;width
         <div class="chart-wrap" style="height: 200px;">
           <svg viewBox="0 0 720 200" preserveAspectRatio="xMidYMid meet" style="width: 100%; height: 200px;">
             <line x1="30" y1="100" x2="690" y2="100" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
-            <g font-family="ui-monospace,monospace" text-anchor="middle">
+            <g font-family="IBM Plex Mono, ui-monospace, monospace" text-anchor="middle">
               <!-- 1763 — below — gold (publication) -->
-              <circle cx="30" cy="100" r="5" fill="#ffe14d"/>
-              <text x="30" y="118" fill="#ffe14d" font-size="11">1763</text>
-              <text x="30" y="134" fill="#a8a69e" font-size="9.5">bayes published</text>
-              <text x="30" y="146" fill="#6c6a64" font-size="9">(he died 1761)</text>
+              <circle cx="30" cy="100" r="5" fill="#ffd54d"/>
+              <text x="30" y="118" fill="#ffd54d" font-size="11">1763</text>
+              <text x="30" y="134" fill="#a7bdd1" font-size="9.5">bayes published</text>
+              <text x="30" y="146" fill="#819ab1" font-size="9">(he died 1761)</text>
 
               <!-- 1812 — above — gray -->
-              <circle cx="153" cy="100" r="5" fill="#a8a69e"/>
-              <text x="153" y="58" fill="#a8a69e" font-size="9.5">laplace</text>
-              <text x="153" y="70" fill="#a8a69e" font-size="9.5">rediscovers</text>
-              <text x="153" y="86" fill="#a8a69e" font-size="11">1812</text>
+              <circle cx="153" cy="100" r="5" fill="#a7bdd1"/>
+              <text x="153" y="58" fill="#a7bdd1" font-size="9.5">laplace</text>
+              <text x="153" y="70" fill="#a7bdd1" font-size="9.5">rediscovers</text>
+              <text x="153" y="86" fill="#a7bdd1" font-size="11">1812</text>
 
               <!-- 1946 — below — gray -->
-              <circle cx="489" cy="100" r="5" fill="#a8a69e"/>
-              <text x="489" y="118" fill="#a8a69e" font-size="11">1946</text>
-              <text x="489" y="134" fill="#a8a69e" font-size="9.5">cox theorem</text>
+              <circle cx="489" cy="100" r="5" fill="#a7bdd1"/>
+              <text x="489" y="118" fill="#a7bdd1" font-size="11">1946</text>
+              <text x="489" y="134" fill="#a7bdd1" font-size="9.5">cox theorem</text>
 
               <!-- 1957 — above — gray -->
-              <circle cx="517" cy="100" r="5" fill="#a8a69e"/>
-              <text x="517" y="58" fill="#a8a69e" font-size="9.5">jaynes</text>
-              <text x="517" y="70" fill="#a8a69e" font-size="9.5">maxent</text>
-              <text x="517" y="86" fill="#a8a69e" font-size="11">1957</text>
+              <circle cx="517" cy="100" r="5" fill="#a7bdd1"/>
+              <text x="517" y="58" fill="#a7bdd1" font-size="9.5">jaynes</text>
+              <text x="517" y="70" fill="#a7bdd1" font-size="9.5">maxent</text>
+              <text x="517" y="86" fill="#a7bdd1" font-size="11">1957</text>
 
               <!-- 2003 — below — gold (publication) -->
-              <circle cx="632" cy="100" r="5" fill="#ffe14d"/>
-              <text x="632" y="118" fill="#ffe14d" font-size="11">2003</text>
-              <text x="632" y="134" fill="#a8a69e" font-size="9.5">jaynes' book out</text>
-              <text x="632" y="146" fill="#6c6a64" font-size="9">(he died 1998)</text>
+              <circle cx="632" cy="100" r="5" fill="#ffd54d"/>
+              <text x="632" y="118" fill="#ffd54d" font-size="11">2003</text>
+              <text x="632" y="134" fill="#a7bdd1" font-size="9.5">jaynes' book out</text>
+              <text x="632" y="146" fill="#819ab1" font-size="9">(he died 1998)</text>
 
               <!-- 2026 — above — green (now) -->
-              <circle cx="690" cy="100" r="6" fill="#5dcaa5"/>
-              <text x="690" y="58" fill="#5dcaa5" font-size="9.5">this</text>
-              <text x="690" y="70" fill="#5dcaa5" font-size="9.5">protocol</text>
-              <text x="690" y="86" fill="#5dcaa5" font-size="11">2026</text>
+              <circle cx="690" cy="100" r="6" fill="#43d4ff"/>
+              <text x="690" y="58" fill="#43d4ff" font-size="9.5">this</text>
+              <text x="690" y="70" fill="#43d4ff" font-size="9.5">protocol</text>
+              <text x="690" y="86" fill="#43d4ff" font-size="11">2026</text>
             </g>
           </svg>
         </div>
@@ -1403,7 +1416,7 @@ body{isolation:isolate;background:#030403}#ovyns-fx{position:fixed;inset:0;width
           <div style="background:var(--surface-2);border:0.5px solid var(--border-strong);border-radius:8px;padding:10px 18px;min-width:280px;text-align:center;">spl_token_2022::transfer_checked</div>
           <div style="color:var(--text-3);font-size:11px;line-height:1;">&darr; &nbsp; <span style="color:var(--info-text);">CPI &middot; transfer hook &middot; atomic</span></div>
 
-          <div style="background:rgba(232,196,120,0.08);border:0.5px solid var(--info-border);border-radius:8px;padding:14px 20px;min-width:280px;text-align:left;">
+          <div style="background:rgba(67,212,255,0.08);border:0.5px solid var(--info-border);border-radius:8px;padding:14px 20px;min-width:280px;text-align:left;">
             <div style="color:var(--info-text);font-weight:500;margin-bottom:8px;text-align:center;">onsnes::execute</div>
             <div style="color:var(--text-2);font-size:12px;line-height:1.7;">
               &middot; read pool active bin &rarr; trade price<br>
@@ -1804,8 +1817,8 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
 
   // overview hero charts
   (function () {
-    const C_LINE = '#ffe14d', C_LINE2 = '#a8a69e', C_BG = '#26241e',
-          C_GRID = 'rgba(255,255,255,0.06)', C_TXT = '#a8a69e', C_OK = '#5dcaa5';
+    const C_LINE = '#ffd54d', C_LINE2 = '#a7bdd1', C_BG = '#152639',
+          C_GRID = 'rgba(255,255,255,0.06)', C_TXT = '#a7bdd1', C_OK = '#43d4ff';
 
     // deterministic PRNG so mock charts look identical across refreshes
     let _s = 42; const rng = () => { _s = (_s * 9301 + 49297) % 233280; return _s / 233280; };
@@ -1840,12 +1853,12 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
         }
         mapPts.push(`${(x + cw / 2).toFixed(1)},${(MT + argmax * ch + ch / 2).toFixed(1)}`);
       }
-      const mapLine = `<polyline points="${mapPts.join(' ')}" fill="none" stroke="#ffffff" stroke-width="1.4" opacity="0.9"/>`;
-      const yLhigh = `<text x="${ML - 10}" y="${MT + 12}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="11" text-anchor="end">high</text>`;
-      const yLlow = `<text x="${ML - 10}" y="${H - MB - 4}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="11" text-anchor="end">low</text>`;
-      const xLstart = `<text x="${ML}" y="${H - 10}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="11">100 blocks ago</text>`;
-      const xLend = `<text x="${W - MR}" y="${H - 10}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="11" text-anchor="end">now</text>`;
-      const legend = `<g font-family="ui-monospace,monospace" font-size="11">
+      const mapLine = `<polyline points="${mapPts.join(' ')}" fill="none" stroke="#43d4ff" stroke-width="1.4" opacity="0.9"/>`;
+      const yLhigh = `<text x="${ML - 10}" y="${MT + 12}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" text-anchor="end">high</text>`;
+      const yLlow = `<text x="${ML - 10}" y="${H - MB - 4}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" text-anchor="end">low</text>`;
+      const xLstart = `<text x="${ML}" y="${H - 10}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11">100 blocks ago</text>`;
+      const xLend = `<text x="${W - MR}" y="${H - 10}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" text-anchor="end">now</text>`;
+      const legend = `<g font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11">
         <rect x="${W - MR - 250}" y="${MT + 2}" width="12" height="9" fill="${C_LINE}" opacity="0.7"/><text x="${W - MR - 232}" y="${MT + 11}" fill="${C_TXT}">belief density</text>
         <line x1="${W - MR - 132}" y1="${MT + 7}" x2="${W - MR - 108}" y2="${MT + 7}" stroke="#ffffff" stroke-width="1.4"/><text x="${W - MR - 102}" y="${MT + 11}" fill="${C_TXT}">most-likely price</text>
       </g>`;
@@ -1873,9 +1886,9 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
       }
       const axis = `<line x1="${ML}" y1="${H - MB}" x2="${W - MR}" y2="${H - MB}" stroke="${C_GRID}" stroke-width="0.5"/>`;
       const mapX = ML + mapIdx * bw + bw / 2;
-      const mapLabel = `<text x="${mapX.toFixed(1)}" y="${MT + 9}" fill="${C_LINE}" font-family="ui-monospace,monospace" font-size="10" text-anchor="middle">MAP</text>`;
-      const xL = `<text x="${ML}" y="${H - 8}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="11">low</text>`;
-      const xR = `<text x="${W - MR}" y="${H - 8}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="11" text-anchor="end">high</text>`;
+      const mapLabel = `<text x="${mapX.toFixed(1)}" y="${MT + 9}" fill="${C_LINE}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="middle">MAP</text>`;
+      const xL = `<text x="${ML}" y="${H - 8}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11">low</text>`;
+      const xR = `<text x="${W - MR}" y="${H - 8}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" text-anchor="end">high</text>`;
       svg.innerHTML = axis + bars + mapLabel + xL + xR;
     })();
 
@@ -1902,10 +1915,10 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
         bars += `<rect x="${(x + 0.6).toFixed(1)}" y="${y.toFixed(1)}" width="${(bw - 1.2).toFixed(1)}" height="${h.toFixed(1)}" fill="${C_LINE}" opacity="${op}"/>`;
       }
       const axis = `<line x1="${ML}" y1="${H - MB}" x2="${W - MR}" y2="${H - MB}" stroke="${C_GRID}" stroke-width="0.5"/>`;
-      const yC = `<text x="${ML - 6}" y="${MT + 12}" fill="${C_LINE}" font-family="ui-monospace,monospace" font-size="11" text-anchor="end">${learned[N - 1].toFixed(2)}</text>`;
-      const yZ = `<text x="${ML - 6}" y="${H - MB}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="11" text-anchor="end">0</text>`;
-      const xL = `<text x="${ML}" y="${H - 8}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="11">start</text>`;
-      const xR = `<text x="${W - MR}" y="${H - 8}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="11" text-anchor="end">now</text>`;
+      const yC = `<text x="${ML - 6}" y="${MT + 12}" fill="${C_LINE}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" text-anchor="end">${learned[N - 1].toFixed(2)}</text>`;
+      const yZ = `<text x="${ML - 6}" y="${H - MB}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" text-anchor="end">0</text>`;
+      const xL = `<text x="${ML}" y="${H - 8}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11">start</text>`;
+      const xR = `<text x="${W - MR}" y="${H - 8}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" text-anchor="end">now</text>`;
       svg.innerHTML = axis + bars + yC + yZ + xL + xR;
     })();
 
@@ -1925,8 +1938,8 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
         ticks += `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="${on ? C_LINE : 'rgba(255,255,255,0.10)'}" stroke-width="2.6" stroke-linecap="round"/>`;
       }
       const pctNum = Math.round(pct * 100);
-      const label = `<text x="${cx}" y="${cy + 3}" fill="${C_LINE}" font-family="ui-monospace,monospace" font-size="26" font-weight="500" text-anchor="middle">${pctNum}%</text>` +
-                    `<text x="${cx}" y="${cy + 21}" fill="${C_TXT}" font-family="ui-monospace,monospace" font-size="10" text-anchor="middle">learned</text>`;
+      const label = `<text x="${cx}" y="${cy + 3}" fill="${C_LINE}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="26" font-weight="500" text-anchor="middle">${pctNum}%</text>` +
+                    `<text x="${cx}" y="${cy + 21}" fill="${C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="middle">learned</text>`;
       svg.innerHTML = ticks + label;
     })();
   })();
@@ -2117,14 +2130,14 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
 
   // ---- shared style constants ----
   const STYLE = {
-    C_LINE:  '#ffe14d',
-    C_LINE2: '#a8a69e',
-    C_BG:    '#26241e',
+    C_LINE:  '#ffd54d',
+    C_LINE2: '#a7bdd1',
+    C_BG:    '#152639',
     C_GRID:  'rgba(255,255,255,0.06)',
-    C_TXT:   '#a8a69e',
-    C_OK:    '#5dcaa5',
-    C_BAD:   '#f09595',
-    C_WARN:  '#ffe14d',
+    C_TXT:   '#a7bdd1',
+    C_OK:    '#43d4ff',
+    C_BAD:   '#ffd54d',
+    C_WARN:  '#ffd54d',
   };
 
   // ---- live render: hero MAP vs market ----
@@ -2163,11 +2176,11 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
       mapPts += `${(x + cw / 2).toFixed(1)},${(MT + yOf(mu) * PH).toFixed(1)} `;
     }
     const mapLine = `<polyline points="${mapPts.trim()}" fill="none" stroke="#ffffff" stroke-width="1.4" opacity="0.9"/>`;
-    const yLhi = `<text x="${ML - 10}" y="${MT + 12}" fill="${STYLE.C_TXT}" font-family="ui-monospace,monospace" font-size="11" text-anchor="end">high</text>`;
-    const yLlo = `<text x="${ML - 10}" y="${H - MB - 4}" fill="${STYLE.C_TXT}" font-family="ui-monospace,monospace" font-size="11" text-anchor="end">low</text>`;
-    const xLs = `<text x="${ML}" y="${H - 10}" fill="${STYLE.C_TXT}" font-family="ui-monospace,monospace" font-size="11">${COLS} blocks ago</text>`;
-    const xLe = `<text x="${W - MR}" y="${H - 10}" fill="${STYLE.C_TXT}" font-family="ui-monospace,monospace" font-size="11" text-anchor="end">now</text>`;
-    const legend = `<g font-family="ui-monospace,monospace" font-size="11">
+    const yLhi = `<text x="${ML - 10}" y="${MT + 12}" fill="${STYLE.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" text-anchor="end">high</text>`;
+    const yLlo = `<text x="${ML - 10}" y="${H - MB - 4}" fill="${STYLE.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" text-anchor="end">low</text>`;
+    const xLs = `<text x="${ML}" y="${H - 10}" fill="${STYLE.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11">${COLS} blocks ago</text>`;
+    const xLe = `<text x="${W - MR}" y="${H - 10}" fill="${STYLE.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" text-anchor="end">now</text>`;
+    const legend = `<g font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11">
       <rect x="${W - MR - 250}" y="${MT + 2}" width="12" height="9" fill="${STYLE.C_LINE}" opacity="0.7"/><text x="${W - MR - 232}" y="${MT + 11}" fill="${STYLE.C_TXT}">belief density</text>
       <line x1="${W - MR - 132}" y1="${MT + 7}" x2="${W - MR - 108}" y2="${MT + 7}" stroke="#ffffff" stroke-width="1.4"/><text x="${W - MR - 102}" y="${MT + 11}" fill="${STYLE.C_TXT}">most-likely price</text>
     </g>`;
@@ -2198,9 +2211,9 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
     }
     const axis = `<line x1="${ML}" y1="${H - MB}" x2="${W - MR}" y2="${H - MB}" stroke="${STYLE.C_GRID}" stroke-width="0.5"/>`;
     const mapX = ML + mapIdx * bw + bw / 2;
-    const mapLabel = `<text x="${mapX.toFixed(1)}" y="${MT + 9}" fill="${STYLE.C_LINE}" font-family="ui-monospace,monospace" font-size="10" text-anchor="middle">MAP</text>`;
-    const xL = `<text x="${ML}" y="${H - 8}" fill="${STYLE.C_TXT}" font-family="ui-monospace,monospace" font-size="11">low</text>`;
-    const xR = `<text x="${W - MR}" y="${H - 8}" fill="${STYLE.C_TXT}" font-family="ui-monospace,monospace" font-size="11" text-anchor="end">high</text>`;
+    const mapLabel = `<text x="${mapX.toFixed(1)}" y="${MT + 9}" fill="${STYLE.C_LINE}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="middle">MAP</text>`;
+    const xL = `<text x="${ML}" y="${H - 8}" fill="${STYLE.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11">low</text>`;
+    const xR = `<text x="${W - MR}" y="${H - 8}" fill="${STYLE.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" text-anchor="end">high</text>`;
     svg.innerHTML = axis + bars + mapLabel + xL + xR;
   }
 
@@ -2226,10 +2239,10 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
     }
     const axis = `<line x1="${ML}" y1="${H - MB}" x2="${W - MR}" y2="${H - MB}" stroke="${STYLE.C_GRID}" stroke-width="0.5"/>`;
     const cur = learned[N - 1];
-    const yC = `<text x="${ML - 6}" y="${MT + 12}" fill="${STYLE.C_LINE}" font-family="ui-monospace,monospace" font-size="11" text-anchor="end">${cur.toFixed(2)}</text>`;
-    const yZ = `<text x="${ML - 6}" y="${H - MB}" fill="${STYLE.C_TXT}" font-family="ui-monospace,monospace" font-size="11" text-anchor="end">0</text>`;
-    const xLs = `<text x="${ML}" y="${H - 8}" fill="${STYLE.C_TXT}" font-family="ui-monospace,monospace" font-size="11">start</text>`;
-    const xLe = `<text x="${W - MR}" y="${H - 8}" fill="${STYLE.C_TXT}" font-family="ui-monospace,monospace" font-size="11" text-anchor="end">now</text>`;
+    const yC = `<text x="${ML - 6}" y="${MT + 12}" fill="${STYLE.C_LINE}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" text-anchor="end">${cur.toFixed(2)}</text>`;
+    const yZ = `<text x="${ML - 6}" y="${H - MB}" fill="${STYLE.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" text-anchor="end">0</text>`;
+    const xLs = `<text x="${ML}" y="${H - 8}" fill="${STYLE.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11">start</text>`;
+    const xLe = `<text x="${W - MR}" y="${H - 8}" fill="${STYLE.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" text-anchor="end">now</text>`;
     svg.innerHTML = axis + bars + yC + yZ + xLs + xLe;
   }
 
@@ -2249,8 +2262,8 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
       ticks += `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="${on ? STYLE.C_LINE : 'rgba(255,255,255,0.10)'}" stroke-width="2.6" stroke-linecap="round"/>`;
     }
     const pctNum = Math.round(pct * 100);
-    const label = `<text x="${cx}" y="${cy + 3}" fill="${STYLE.C_LINE}" font-family="ui-monospace,monospace" font-size="26" font-weight="500" text-anchor="middle">${pctNum}%</text>` +
-                  `<text x="${cx}" y="${cy + 21}" fill="${STYLE.C_TXT}" font-family="ui-monospace,monospace" font-size="10" text-anchor="middle">learned</text>`;
+    const label = `<text x="${cx}" y="${cy + 3}" fill="${STYLE.C_LINE}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="26" font-weight="500" text-anchor="middle">${pctNum}%</text>` +
+                  `<text x="${cx}" y="${cy + 21}" fill="${STYLE.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="middle">learned</text>`;
     svg.innerHTML = ticks + label;
 
     const meta = svg.closest('.card')?.querySelector('.card-meta');
@@ -2293,10 +2306,10 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
       const mapX = ML + (mapIdx + 0.5) * bw;
       const axis = `<line x1="${ML}" y1="${H - MB}" x2="${W - MR}" y2="${H - MB}" stroke="${S.C_GRID}" stroke-width="0.5"/>`;
       const mapLine = `<line x1="${mapX.toFixed(2)}" y1="${MT}" x2="${mapX.toFixed(2)}" y2="${H - MB}" stroke="${S.C_LINE}" stroke-width="1" stroke-dasharray="2 3" opacity="0.6"/>`;
-      const mapLabel = `<text x="${mapX.toFixed(2)}" y="${MT + 10}" fill="${S.C_LINE}" font-family="ui-monospace,monospace" font-size="10" text-anchor="middle">MAP</text>`;
-      const xL = `<text x="${ML}" y="${H - 8}" fill="${S.C_TXT}" font-family="ui-monospace,monospace" font-size="10">${inf.bins.lo.toExponential(2)}</text>`;
-      const xR = `<text x="${W - MR}" y="${H - 8}" fill="${S.C_TXT}" font-family="ui-monospace,monospace" font-size="10" text-anchor="end">${inf.bins.hi.toExponential(2)}</text>`;
-      const yL = `<text x="6" y="${MT + 10}" fill="${S.C_TXT}" font-family="ui-monospace,monospace" font-size="10">P</text>`;
+      const mapLabel = `<text x="${mapX.toFixed(2)}" y="${MT + 10}" fill="${S.C_LINE}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="middle">MAP</text>`;
+      const xL = `<text x="${ML}" y="${H - 8}" fill="${S.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10">${inf.bins.lo.toExponential(2)}</text>`;
+      const xR = `<text x="${W - MR}" y="${H - 8}" fill="${S.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="end">${inf.bins.hi.toExponential(2)}</text>`;
+      const yL = `<text x="6" y="${MT + 10}" fill="${S.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10">P</text>`;
       svg.innerHTML = axis + bars + mapLine + mapLabel + xL + xR + yL;
     })();
 
@@ -2320,9 +2333,9 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
       const cur = hist[N - 1];
       const grid = [H0, cur, lo].map(v =>
         `<line x1="${ML}" y1="${yAt(v)}" x2="${W - MR}" y2="${yAt(v)}" stroke="${S.C_GRID}" stroke-width="0.5"/>` +
-        `<text x="${ML - 6}" y="${yAt(v) + 3}" fill="${S.C_TXT}" font-family="ui-monospace,monospace" font-size="10" text-anchor="end">${v.toFixed(2)}</text>`
+        `<text x="${ML - 6}" y="${yAt(v) + 3}" fill="${S.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="end">${v.toFixed(2)}</text>`
       ).join('');
-      const refLabel = `<text x="${W - MR}" y="${yAt(H0) - 4}" fill="${S.C_TXT}" font-family="ui-monospace,monospace" font-size="9" text-anchor="end">H₀ = ${H0.toFixed(2)}</text>`;
+      const refLabel = `<text x="${W - MR}" y="${yAt(H0) - 4}" fill="${S.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="9" text-anchor="end">H₀ = ${H0.toFixed(2)}</text>`;
       svg.innerHTML = grid + `<path d="${area}" fill="${S.C_LINE}" opacity="0.10"/>` +
         `<polyline points="${poly.trim()}" fill="none" stroke="${S.C_LINE}" stroke-width="1.3"/>` + refLabel;
     })();
@@ -2344,7 +2357,7 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
         mktDots += `<circle cx="${xAt(i).toFixed(1)}" cy="${yAt(closes[i]).toFixed(1)}" r="1.8" fill="${S.C_LINE2}" opacity="0.85"/>`;
       }
       const axis = `<line x1="${ML}" y1="${H - MB}" x2="${W - MR}" y2="${H - MB}" stroke="${S.C_GRID}" stroke-width="0.5"/>`;
-      const legend = `<g font-family="ui-monospace,monospace" font-size="10">
+      const legend = `<g font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10">
         <line x1="${W - MR - 130}" y1="${MT + 8}" x2="${W - MR - 115}" y2="${MT + 8}" stroke="${S.C_LINE}" stroke-width="1.3"/><text x="${W - MR - 110}" y="${MT + 11}" fill="${S.C_TXT}">MAP</text>
         <circle cx="${W - MR - 65}" cy="${MT + 8}" r="2" fill="${S.C_LINE2}"/><text x="${W - MR - 55}" y="${MT + 11}" fill="${S.C_TXT}">market</text>
       </g>`;
@@ -2390,7 +2403,7 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
         g += `<rect x="${xAt(i).toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" fill="${c}" opacity="0.75"/>`;
       }
       const axis = `<line x1="${ML}" y1="${H - MB}" x2="${W - MR}" y2="${H - MB}" stroke="${S.C_GRID}" stroke-width="0.5"/>`;
-      const yMax = `<text x="${ML - 6}" y="${MT + 10}" fill="${S.C_TXT}" font-family="ui-monospace,monospace" font-size="10" text-anchor="end">${max.toFixed(3)}</text>`;
+      const yMax = `<text x="${ML - 6}" y="${MT + 10}" fill="${S.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="end">${max.toFixed(3)}</text>`;
       svg.innerHTML = axis + g + yMax;
     })();
 
@@ -2411,8 +2424,8 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
       const fg = pct > 0.001 ? arc(a0, a, S.C_LINE, 12) : '';
       const pctNum = (pct * 100).toFixed(1);
       const stage = pct < 0.05 ? 'newborn' : pct < 0.25 ? 'adolescent' : pct < 0.60 ? 'mature' : 'expert';
-      const label = `<text x="${cx}" y="${cy + 4}" fill="${S.C_LINE}" font-family="ui-monospace,monospace" font-size="28" text-anchor="middle">${pctNum}%</text>` +
-                    `<text x="${cx}" y="${cy + 28}" fill="${S.C_TXT}" font-family="ui-monospace,monospace" font-size="11" text-anchor="middle">${stage}</text>`;
+      const label = `<text x="${cx}" y="${cy + 4}" fill="${S.C_LINE}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="28" text-anchor="middle">${pctNum}%</text>` +
+                    `<text x="${cx}" y="${cy + 28}" fill="${S.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" text-anchor="middle">${stage}</text>`;
       svg.innerHTML = bg + fg + label;
     })();
   }
@@ -2497,14 +2510,14 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
       for (let i = 0; i <= span; i++) line += `${xAt(i).toFixed(1)},${yAt(valid[i]).toFixed(1)} `;
       const zero = `<line x1="${ML}" y1="${yAt(0)}" x2="${W - MR}" y2="${yAt(0)}" stroke="${S.C_OK}" stroke-width="1" stroke-dasharray="3 4" opacity="0.6"/>`;
       const surprise = `<line x1="${xAt(0)}" y1="${MT}" x2="${xAt(0)}" y2="${H - MB}" stroke="${S.C_BAD}" stroke-width="1" stroke-dasharray="2 3" opacity="0.5"/>` +
-        `<text x="${xAt(0) + 4}" y="${MT + 10}" fill="${S.C_BAD}" font-family="ui-monospace,monospace" font-size="10">surprise</text>`;
+        `<text x="${xAt(0) + 4}" y="${MT + 10}" fill="${S.C_BAD}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10">surprise</text>`;
       const xLabels = [0, 10, 20, 30].map(k => {
         const x = xAt(Math.min(k, span));
-        return `<text x="${x}" y="${H - 8}" fill="${S.C_TXT}" font-family="ui-monospace,monospace" font-size="10" text-anchor="middle">t+${k}</text>`;
+        return `<text x="${x}" y="${H - 8}" fill="${S.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="middle">t+${k}</text>`;
       }).join('');
-      const yT = `<text x="${ML - 6}" y="${yAt(hi) + 10}" fill="${S.C_TXT}" font-family="ui-monospace,monospace" font-size="10" text-anchor="end">${hi.toFixed(2)}</text>`;
-      const yZ = `<text x="${ML - 6}" y="${yAt(0) + 3}" fill="${S.C_TXT}" font-family="ui-monospace,monospace" font-size="10" text-anchor="end">0.00</text>`;
-      const noData = surprises.length === 0 ? `<text x="${(ML+W-MR)/2}" y="${(MT+H-MB)/2}" fill="${S.C_TXT}" font-family="ui-monospace,monospace" font-size="11" text-anchor="middle" opacity="0.6">no surprises yet</text>` : '';
+      const yT = `<text x="${ML - 6}" y="${yAt(hi) + 10}" fill="${S.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="end">${hi.toFixed(2)}</text>`;
+      const yZ = `<text x="${ML - 6}" y="${yAt(0) + 3}" fill="${S.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="end">0.00</text>`;
+      const noData = surprises.length === 0 ? `<text x="${(ML+W-MR)/2}" y="${(MT+H-MB)/2}" fill="${S.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" text-anchor="middle" opacity="0.6">no surprises yet</text>` : '';
       svg.innerHTML = zero + surprise +
         (surprises.length > 0 ? `<path d="${band}" fill="${S.C_LINE}" opacity="0.14"/>` : '') +
         (surprises.length > 0 ? `<polyline points="${line.trim()}" fill="none" stroke="${S.C_LINE}" stroke-width="1.4"/>` : '') +
@@ -2535,10 +2548,10 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
         const b = Math.round(120 - 80 * (1 - a));
         cells += `<rect x="${x.toFixed(2)}" y="${top}" width="${cellW.toFixed(2)}" height="${(bot - top).toFixed(2)}" fill="rgb(${r},${g},${b})" opacity="${(0.15 + 0.85 * a).toFixed(2)}"/>`;
       }
-      const xL = `<text x="${ML}" y="${H - 18}" fill="${S.C_TXT}" font-family="ui-monospace,monospace" font-size="10">${inf.bins.lo.toExponential(2)}</text>`;
-      const xR = `<text x="${W - MR}" y="${H - 18}" fill="${S.C_TXT}" font-family="ui-monospace,monospace" font-size="10" text-anchor="end">${inf.bins.hi.toExponential(2)}</text>`;
-      const palePale = `<text x="${ML}" y="${MT - 14}" fill="${S.C_TXT}" font-family="ui-monospace,monospace" font-size="10">unseen</text>`;
-      const dark = `<text x="${W - MR}" y="${MT - 14}" fill="${S.C_LINE}" font-family="ui-monospace,monospace" font-size="10" text-anchor="end">most-learned region</text>`;
+      const xL = `<text x="${ML}" y="${H - 18}" fill="${S.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10">${inf.bins.lo.toExponential(2)}</text>`;
+      const xR = `<text x="${W - MR}" y="${H - 18}" fill="${S.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="end">${inf.bins.hi.toExponential(2)}</text>`;
+      const palePale = `<text x="${ML}" y="${MT - 14}" fill="${S.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10">unseen</text>`;
+      const dark = `<text x="${W - MR}" y="${MT - 14}" fill="${S.C_LINE}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="end">most-learned region</text>`;
       const axis = `<line x1="${ML}" y1="${bot + 1}" x2="${W - MR}" y2="${bot + 1}" stroke="${S.C_GRID}" stroke-width="0.5"/>`;
       svg.innerHTML = cells + axis + xL + xR + palePale + dark;
     })();
@@ -2565,10 +2578,10 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
       const grid = [0, 0.25, 0.5, 0.75, 1].map(v =>
         `<line x1="${xAt(v)}" y1="${MT}" x2="${xAt(v)}" y2="${H - MB}" stroke="${S.C_GRID}" stroke-width="0.5"/>` +
         `<line x1="${ML}" y1="${yAt(v)}" x2="${W - MR}" y2="${yAt(v)}" stroke="${S.C_GRID}" stroke-width="0.5"/>` +
-        `<text x="${xAt(v)}" y="${H - 8}" fill="${S.C_TXT}" font-family="ui-monospace,monospace" font-size="9" text-anchor="middle">${v.toFixed(2)}</text>` +
-        (v === 0 ? '' : `<text x="${ML - 6}" y="${yAt(v) + 3}" fill="${S.C_TXT}" font-family="ui-monospace,monospace" font-size="9" text-anchor="end">${v.toFixed(2)}</text>`)
+        `<text x="${xAt(v)}" y="${H - 8}" fill="${S.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="9" text-anchor="middle">${v.toFixed(2)}</text>` +
+        (v === 0 ? '' : `<text x="${ML - 6}" y="${yAt(v) + 3}" fill="${S.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="9" text-anchor="end">${v.toFixed(2)}</text>`)
       ).join('');
-      const yLab = `<text transform="translate(10 ${(MT + H - MB) / 2}) rotate(-90)" fill="${S.C_TXT}" font-family="ui-monospace,monospace" font-size="10" text-anchor="middle">actual frequency</text>`;
+      const yLab = `<text transform="translate(10 ${(MT + H - MB) / 2}) rotate(-90)" fill="${S.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="middle">actual frequency</text>`;
       svg.innerHTML = grid + diag + `<polyline points="${line.trim()}" fill="none" stroke="${S.C_LINE}" stroke-width="1.4"/>` + yLab;
     })();
 
@@ -2595,9 +2608,9 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
       const axis = `<line x1="${ML}" y1="${H - MB}" x2="${W - MR}" y2="${H - MB}" stroke="${S.C_GRID}" stroke-width="0.5"/>`;
       const dot = `<circle cx="${lastX.toFixed(1)}" cy="${lastY.toFixed(1)}" r="4.5" fill="${S.C_OK}" stroke="${S.C_BG}" stroke-width="1.5"/>` +
                   `<line x1="${lastX.toFixed(1)}" y1="${MT}" x2="${lastX.toFixed(1)}" y2="${H - MB}" stroke="${S.C_OK}" stroke-width="0.8" stroke-dasharray="2 3" opacity="0.55"/>` +
-                  `<text x="${lastX.toFixed(1) + 6}" y="${MT + 11}" fill="${S.C_OK}" font-family="ui-monospace,monospace" font-size="10">last swap</text>`;
-      const xL = `<text x="${ML}" y="${H - 8}" fill="${S.C_TXT}" font-family="ui-monospace,monospace" font-size="10">${inf.bins.lo.toExponential(2)}</text>`;
-      const xR = `<text x="${W - MR}" y="${H - 8}" fill="${S.C_TXT}" font-family="ui-monospace,monospace" font-size="10" text-anchor="end">${inf.bins.hi.toExponential(2)}</text>`;
+                  `<text x="${lastX.toFixed(1) + 6}" y="${MT + 11}" fill="${S.C_OK}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10">last swap</text>`;
+      const xL = `<text x="${ML}" y="${H - 8}" fill="${S.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10">${inf.bins.lo.toExponential(2)}</text>`;
+      const xR = `<text x="${W - MR}" y="${H - 8}" fill="${S.C_TXT}" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" text-anchor="end">${inf.bins.hi.toExponential(2)}</text>`;
       svg.innerHTML = axis +
         `<path d="${area}" fill="${S.C_LINE}" opacity="0.12"/>` +
         `<polyline points="${line.trim()}" fill="none" stroke="${S.C_LINE}" stroke-width="1.3"/>` +
@@ -2737,12 +2750,12 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
  const pointer={x:-1000,y:-1000};const words=['0101','P(H|E)','0x7F','BAYES','0110','λ = 0.98','OOBLU','Σ p = 1','POSTERIOR','>> UPDATE','1010','ENTROPY'];let columns=[];
  function resize(){w=innerWidth;h=innerHeight;dpr=Math.min(devicePixelRatio||1,1.5);c.width=Math.round(w*dpr);c.height=Math.round(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);columns=Array.from({length:Math.min(32,Math.ceil(w/65))},(_,i)=>({x:i*65+12,y:Math.random()*h,speed:15+Math.random()*24,offset:i%words.length}));draw(0);}
  function draw(dt){ctx.clearRect(0,0,w,h);elapsed+=dt;
- ctx.lineWidth=.6;ctx.strokeStyle='rgba(255,210,60,.055)';const grid=68;
+ ctx.lineWidth=.6;ctx.strokeStyle='rgba(67,212,255,.055)';const grid=68;
  for(let x=0;x<w;x+=grid){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,h);ctx.stroke();}for(let y=0;y<h;y+=grid){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(w,y);ctx.stroke();}
- ctx.font='10px ui-monospace,monospace';columns.forEach(col=>{col.y=(col.y+dt*col.speed)%(h+210);for(let j=0;j<7;j++){ctx.fillStyle=j===0?'rgba(255,234,155,.48)':`rgba(204,171,62,${.22*(1-j/7)})`;ctx.fillText(words[(col.offset+j)%words.length],col.x,col.y-j*24);}});
- for(let i=0;i<3;i++){const y=((elapsed*(24+i*8)+i*h/3)%(h+350))-175;const slope=i%2===0?.19:-.15;const g=ctx.createLinearGradient(0,y,w,y+slope*w);g.addColorStop(0,'#ffd34000');g.addColorStop(.45,'#ffd34070');g.addColorStop(.7,'#fff6c9aa');g.addColorStop(1,'#ffd34000');ctx.strokeStyle=g;ctx.shadowColor='#ffc400';ctx.shadowBlur=18;ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(w,y+slope*w);ctx.stroke();ctx.shadowBlur=0;}
+ ctx.font='10px "IBM Plex Mono", ui-monospace, monospace';columns.forEach(col=>{col.y=(col.y+dt*col.speed)%(h+210);for(let j=0;j<7;j++){ctx.fillStyle=j===0?'rgba(160,238,255,.48)':`rgba(67,212,255,${.22*(1-j/7)})`;ctx.fillText(words[(col.offset+j)%words.length],col.x,col.y-j*24);}});
+ for(let i=0;i<3;i++){const y=((elapsed*(24+i*8)+i*h/3)%(h+350))-175;const slope=i%2===0?.19:-.15;const g=ctx.createLinearGradient(0,y,w,y+slope*w);g.addColorStop(0,'#24bfff00');g.addColorStop(.45,'#24bfff70');g.addColorStop(.7,'#a0eeffaa');g.addColorStop(1,'#24bfff00');ctx.strokeStyle=g;ctx.shadowColor='#24bfff';ctx.shadowBlur=18;ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(w,y+slope*w);ctx.stroke();ctx.shadowBlur=0;}
  for(let i=0;i<25;i++){const x=(Math.sin(i*73.2)*.5+.5)*w,y=(h+i*57-elapsed*(5+i%4))%h;ctx.fillStyle=`rgba(255,222,108,${.15+.18*(Math.sin(elapsed+i)+1)/2})`;ctx.fillRect(x,y,i%4===0?2:1,2);}
- if(pointer.x>0){const glow=ctx.createRadialGradient(pointer.x,pointer.y,0,pointer.x,pointer.y,260);glow.addColorStop(0,'#ffce0010');glow.addColorStop(1,'#ffce0000');ctx.fillStyle=glow;ctx.fillRect(0,0,w,h);}
+ if(pointer.x>0){const glow=ctx.createRadialGradient(pointer.x,pointer.y,0,pointer.x,pointer.y,260);glow.addColorStop(0,'#24bfff10');glow.addColorStop(1,'#24bfff00');ctx.fillStyle=glow;ctx.fillRect(0,0,w,h);}
  c.dataset.frame=String(Number(c.dataset.frame||0)+1);
  }
  function loop(t){raf=0;if(!enabled||document.hidden)return;if(t-last>=33){draw(Math.min((t-last)/1000,.08));last=t;}raf=requestAnimationFrame(loop);}
@@ -2750,18 +2763,18 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
  btn.onclick=()=>{enabled=!enabled;sync();};addEventListener('resize',resize);addEventListener('pointermove',e=>{pointer.x=e.clientX;pointer.y=e.clientY;},{passive:true});document.addEventListener('visibilitychange',sync);reduced.addEventListener('change',e=>{enabled=!e.matches;sync();});resize();sync();
 })();
 </script><style>
-#connect-wallet{display:block;width:100%;margin:18px 0;padding:12px 8px;border:1px solid #ffe14d88;border-radius:9px;background:linear-gradient(130deg,#ffe482,#d8aa28);color:#181400;font-weight:700;cursor:pointer}#wallet-dialog{width:min(420px,92vw);box-sizing:border-box;background:#10120f;color:#eee;border:1px solid #ffe14d55;border-radius:18px;padding:28px;box-shadow:0 0 70px #ffc40018}#wallet-dialog::backdrop{background:#000a;backdrop-filter:blur(8px)}#wallet-dialog h2{margin:0;font-size:24px}#wallet-dialog p{font-size:12px;color:#aaa}#wallet-close{float:right;background:none;border:0;color:#ccc;font-size:24px;cursor:pointer}.wallet-choice{display:flex;align-items:center;gap:12px;width:100%;padding:16px;margin:10px 0;border:1px solid #ffffff19;border-radius:10px;background:#1c1f19;color:#fff;text-align:left;cursor:pointer}.wallet-choice:hover{border-color:#ffe14d}.wallet-choice b{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;font-size:19px}.wallet-choice small{margin-left:auto;color:#b5b5a6}.wallet-choice:disabled{opacity:.5;cursor:wait}#wallet-address{word-break:break-all;font:13px monospace;color:#ffe7a0;margin:20px 0}#wallet-message{min-height:22px;color:#ffe7a0!important}#wallet-actions button{padding:10px 16px;margin-right:10px;border:1px solid #ffe14d55;border-radius:8px;background:#252619;color:#fff;cursor:pointer}#wallet-install{color:#ffe14d}
+#connect-wallet{display:block;width:100%;margin:18px 0;padding:12px 8px;border:1px solid #ffd54d88;border-radius:9px;background:linear-gradient(130deg,#ffe482,#d8aa28);color:#181400;font-weight:700;cursor:pointer}#wallet-dialog{width:min(420px,92vw);box-sizing:border-box;background:#101d2b;color:#eee;border:1px solid #ffd54d55;border-radius:18px;padding:28px;box-shadow:0 0 70px #ffc40018}#wallet-dialog::backdrop{background:#000a;backdrop-filter:blur(8px)}#wallet-dialog h2{margin:0;font-size:24px}#wallet-dialog p{font-size:12px;color:#aaa}#wallet-close{float:right;background:none;border:0;color:#ccc;font-size:24px;cursor:pointer}.wallet-choice{display:flex;align-items:center;gap:12px;width:100%;padding:16px;margin:10px 0;border:1px solid #ffffff19;border-radius:10px;background:#152639;color:#fff;text-align:left;cursor:pointer}.wallet-choice:hover{border-color:#ffd54d}.wallet-choice b{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;font-size:19px}.wallet-choice small{margin-left:auto;color:#a7bdd1}.wallet-choice:disabled{opacity:.5;cursor:wait}#wallet-address{word-break:break-all;font:13px monospace;color:#ffe7a0;margin:20px 0}#wallet-message{min-height:22px;color:#ffe7a0!important}#wallet-actions button{padding:10px 16px;margin-right:10px;border:1px solid #ffd54d55;border-radius:8px;background:#152639;color:#fff;cursor:pointer}#wallet-install{color:#ffd54d}
 </style>
 <dialog id="wallet-dialog" aria-labelledby="wallet-title"><button id="wallet-close" aria-label="Close">×</button><h2 id="wallet-title">Connect Wallet</h2><p>Choose your Solana wallet</p><div id="wallet-options"></div><div id="wallet-address" hidden></div><div id="wallet-actions" hidden><button id="wallet-copy">Copy Address</button><button id="wallet-disconnect">Disconnect</button></div><p id="wallet-message" role="status" aria-live="polite"></p><a id="wallet-install" hidden target="_blank" rel="noopener noreferrer">Install from the official website ↗</a><p>Connect your public address only. No signature or transfer requested.</p></dialog>
 <script>
 (()=>{
-const wallets=[{name:'Phantom',color:'#ab9ff2',symbol:'P',url:'https://phantom.com/',get:()=>window.phantom?.solana||(window.solana?.isPhantom?window.solana:null)},{name:'Solflare',color:'#fc9638',symbol:'S',url:'https://solflare.com/',get:()=>window.solflare},{name:'Backpack',color:'#ed5757',symbol:'B',url:'https://backpack.app/',get:()=>window.backpack?.solana||window.backpack}];
+const wallets=[{name:'Phantom',color:'#43d4ff',symbol:'P',url:'https://phantom.com/',get:()=>window.phantom?.solana||(window.solana?.isPhantom?window.solana:null)},{name:'Solflare',color:'#ffd54d',symbol:'S',url:'https://solflare.com/',get:()=>window.solflare},{name:'Backpack',color:'#83e6ff',symbol:'B',url:'https://backpack.app/',get:()=>window.backpack?.solana||window.backpack}];
 const dialog=document.getElementById('wallet-dialog'),options=document.getElementById('wallet-options'),message=document.getElementById('wallet-message'),address=document.getElementById('wallet-address'),actions=document.getElementById('wallet-actions'),install=document.getElementById('wallet-install');
 const button=document.createElement('button');button.id='connect-wallet';button.type='button';button.textContent='Connect Wallet';document.querySelector('.sidebar .wallet').before(button);
 let active=null,account='',busy=false,cleanup=()=>{};
 function reset(){cleanup();cleanup=()=>{};active=null;account='';button.textContent='Connect Wallet';address.hidden=true;actions.hidden=true;options.hidden=false;}
 function setAccount(key){if(!key){reset();return;}account=key.toString();button.textContent=account.slice(0,4)+'…'+account.slice(-4);address.textContent=active.name+' · Solana\n'+account;address.hidden=false;actions.hidden=false;options.hidden=true;}
-function render(){options.replaceChildren();wallets.forEach(w=>{const row=document.createElement('button');row.type='button';row.className='wallet-choice';row.disabled=busy;row.innerHTML=`<b style="background:${w.color};color:#141414">${w.symbol}</b><span>${w.name}</span><small>${w.get()?.connect?'Detected':'Not detected'}</small>`;row.onclick=()=>connect(w);options.append(row);});}
+function render(){options.replaceChildren();wallets.forEach(w=>{const row=document.createElement('button');row.type='button';row.className='wallet-choice';row.disabled=busy;row.innerHTML=`<b style="background:${w.color};color:#101d2b">${w.symbol}</b><span>${w.name}</span><small>${w.get()?.connect?'Detected':'Not detected'}</small>`;row.onclick=()=>connect(w);options.append(row);});}
 async function connect(w){if(busy)return;install.hidden=true;const provider=w.get();if(!provider?.connect){message.textContent=location.protocol==='file:'?'Open the localhost preview URL to connect your wallet.':''+w.name+' not found. Install or enable the extension, then refresh.';install.href=w.url;install.hidden=false;return;}busy=true;render();message.textContent='Confirm in '+w.name+'…';try{const result=await provider.connect();const key=result?.publicKey||provider.publicKey;if(!key)throw Error('No wallet address received. Please try again.');cleanup();active={name:w.name,provider};const changed=k=>{if(active?.provider===provider)setAccount(k);};const disconnected=()=>{if(active?.provider===provider){reset();message.textContent='Wallet disconnected';render();}};provider.on?.('accountChanged',changed);provider.on?.('disconnect',disconnected);cleanup=()=>{provider.removeListener?.('accountChanged',changed);provider.removeListener?.('disconnect',disconnected);};setAccount(key);message.textContent='Connected';}catch(e){message.textContent=e.code===4001||/reject|cancel/i.test(e.message)?'Connection cancelled. Choose a wallet to try again.':'Connection failed: '+'Unlock your wallet and try again.';}finally{busy=false;render();}}
 button.onclick=()=>{message.textContent='';install.hidden=true;render();dialog.showModal();};document.getElementById('wallet-close').onclick=()=>dialog.close();dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
 document.getElementById('wallet-copy').onclick=async()=>{try{await navigator.clipboard.writeText(account);message.textContent='Address copied';}catch{message.textContent='Select the address above to copy it.';}};
