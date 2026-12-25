@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>OVYNS · probability is the logic of science</title>
-<link rel="icon" type="image/png" href="OVYNS.png" />
-<link rel="apple-touch-icon" href="OVYNS.png" />
+<title>OOBLU · probability is the logic of science</title>
+<link rel="icon" type="image/png" href="OOBLU.png" />
+<link rel="apple-touch-icon" href="OOBLU.png" />
 <style>
   :root {
     --bg: #000000;
@@ -473,7 +473,7 @@ body{isolation:isolate;background:#030403}#ovyns-fx{position:fixed;inset:0;width
 <body>
 
 <div class="ca-banner">
-  <span class="ca-label">$OVYNS contract (Solana):</span>
+  <span class="ca-label">$OOBLU contract (Solana):</span>
   <code id="ca-code">TBA</code>
 </div>
 
@@ -481,7 +481,7 @@ body{isolation:isolate;background:#030403}#ovyns-fx{position:fixed;inset:0;width
 <div class="layout">
 
   <aside class="sidebar">
-    <a class="logo" data-nav="index"><img src="OVYNS.png" alt="OVYNS" class="logo-img" /><span class="brand-name">OVYNS</span></a>
+    <a class="logo" data-nav="index"><img src="OOBLU.png" alt="OOBLU" class="logo-img" /><span class="brand-name">OOBLU</span></a>
     <div class="mind-status" title="the protocol is learning">
       <span class="pulse"></span>
       <span>learning · H=<span id="side-entropy">8.00</span> bits</span>
@@ -521,7 +521,7 @@ body{isolation:isolate;background:#030403}#ovyns-fx{position:fixed;inset:0;width
 
     <!-- ========== overview ========== -->
     <section class="page active" data-page="index">
-      <div class="topbar">OVYNS · learning</div>
+      <div class="topbar">OOBLU · learning</div>
       <h1>The first protocol willing to admit it might be wrong</h1>
       <div class="subtitle quote">
         "Probability theory is nothing but common sense reduced to calculation."
@@ -602,7 +602,7 @@ body{isolation:isolate;background:#030403}#ovyns-fx{position:fixed;inset:0;width
 
         <p>A Bayesian protocol does not have this problem. It does not start with a price. It starts with an <strong>open mind</strong> — equal probability for every possible price — and lets every trade nudge that distribution by exactly the amount the trade disagrees with the current belief. When the market is calm, the protocol sharpens. When the market is moving, the protocol slides with it. The mechanism behaves identically whether the price is $0.001 or $1.00. There is no privileged value, because the protocol has no opinions of its own.</p>
 
-        <p>This is what it means for a protocol to <strong>think</strong>. Not to compute, not to detect, not to enforce — but to <em>update</em>. Every other smart contract on Solana is a state machine with fixed rules. OVYNS is a state machine whose rule is itself a function of its own history. The state contains a belief. The belief contains the history. <strong>The contract reasons.</strong></p>
+        <p>This is what it means for a protocol to <strong>think</strong>. Not to compute, not to detect, not to enforce — but to <em>update</em>. Every other smart contract on Solana is a state machine with fixed rules. OOBLU is a state machine whose rule is itself a function of its own history. The state contains a belief. The belief contains the history. <strong>The contract reasons.</strong></p>
 
         <h2>What the math says</h2>
 
@@ -1395,7 +1395,7 @@ body{isolation:isolate;background:#030403}#ovyns-fx{position:fixed;inset:0;width
         <div style="display:flex;flex-direction:column;align-items:center;gap:8px;font-family:var(--mono);font-size:13px;">
 
           <div style="background:var(--surface-2);border:0.5px solid var(--border-strong);border-radius:8px;padding:10px 18px;min-width:280px;text-align:center;">user wallet</div>
-          <div style="color:var(--text-3);font-size:11px;line-height:1;">&darr; &nbsp; <span style="color:var(--text-2);">swap (e.g. 1.4 SOL &rarr; OVYNS)</span></div>
+          <div style="color:var(--text-3);font-size:11px;line-height:1;">&darr; &nbsp; <span style="color:var(--text-2);">swap (e.g. 1.4 SOL &rarr; OOBLU)</span></div>
 
           <div style="background:var(--surface-2);border:0.5px solid var(--border-strong);border-radius:8px;padding:10px 18px;min-width:280px;text-align:center;">Meteora DLMM pool</div>
           <div style="color:var(--text-3);font-size:11px;line-height:1;">&darr; &nbsp; <span style="color:var(--text-2);">CPI</span></div>
@@ -1430,7 +1430,7 @@ body{isolation:isolate;background:#030403}#ovyns-fx{position:fixed;inset:0;width
       <div class="prose" style="max-width:680px;">
 
           <p>Pump.fun supports creating Token-2022 mints via its <code>create_v2</code> instruction. It does not, as of this protocol's deployment, invoke transfer hook CPI from inside its bonding curve swap logic. Even if you grind a Token-2022 mint with a transfer hook extension and successfully register it on pump.fun, the hook will never fire when a user swaps against the bonding curve. The protocol would be inert.</p>
-          <p>Meteora DLMM is currently the one Solana AMM that exposes transfer hook invocation as a first-class feature. Its swap instruction explicitly resolves <code>extra_account_metas</code> and CPIs into the hook program before the transfer settles. This is the only swap venue on Solana where OVYNS can be both deployed and functional. Every other choice was eliminated by mechanism, not by preference.</p>
+          <p>Meteora DLMM is currently the one Solana AMM that exposes transfer hook invocation as a first-class feature. Its swap instruction explicitly resolves <code>extra_account_metas</code> and CPIs into the hook program before the transfer settles. This is the only swap venue on Solana where OOBLU can be both deployed and functional. Every other choice was eliminated by mechanism, not by preference.</p>
           <p>If pump.fun's program is ever upgraded to invoke transfer hooks, this protocol does not benefit &mdash; the deployed mint is bound to the Meteora pool whose address is stamped into the posterior account at initialisation, and that address cannot be changed after first swap. The choice is permanent.</p>
 
               </div>
@@ -1449,7 +1449,7 @@ body{isolation:isolate;background:#030403}#ovyns-fx{position:fixed;inset:0;width
 
       <div class="prose" style="max-width:680px;">
 
-          <p>The most aggressive version of this protocol would have shipped as two tokens. A standard SPL token launched on pump.fun's bonding curve in the usual way, and a Token-2022 mint with the OVYNS hook deployed at the moment of graduation, with a permanent 1:1 wrapper bridging the two. The public token captures the natural launchpad virality; the wrapped token captures the protocol mechanism; the graduation event becomes a second launch beat. On paper it is more complete.</p>
+          <p>The most aggressive version of this protocol would have shipped as two tokens. A standard SPL token launched on pump.fun's bonding curve in the usual way, and a Token-2022 mint with the OOBLU hook deployed at the moment of graduation, with a permanent 1:1 wrapper bridging the two. The public token captures the natural launchpad virality; the wrapped token captures the protocol mechanism; the graduation event becomes a second launch beat. On paper it is more complete.</p>
           <p>It was rejected for three reasons. The wrapper contract becomes its own attack surface, and the deployer cannot in good conscience hand the protocol to its users while sitting on a permission-bearing bridge they cannot fully audit before deployment. The dual-token presentation reads, to most retail observers, as a pattern often used by rugpulls &mdash; extra contracts, extra wallets, extra abstraction &mdash; and the protocol's only defence against that interpretation would be more communication, which contradicts the rest of the design. And the operational complexity quadruples: two mints, one hook program, one wrapper program, two pools, two front-ends, two sets of monitoring, and a small but real risk of liquidity fragmentation between the public and wrapped versions.</p>
           <p>The current architecture chooses the simpler thing. A single mint, on a single venue that supports the mechanism end-to-end, with an address that earns the pump suffix's traffic without entering pump.fun's contract surface. This is a smaller object than the wrapper variant would have been, and the smallness is the point. If the protocol succeeds and the community asks for a wrapper at scale, that is a v2 problem to be solved by whoever the protocol belongs to then, not by the wallet that is about to be emptied.</p>
 
@@ -1933,7 +1933,7 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
 </script>
 
 <!-- ============================================================
-     OVYNS live data module
+     OOBLU live data module
      when CONFIG.ca is set, fetches real swap prices from dexscreener
      and runs client-side Bayesian inference to drive every chart.
      ============================================================ -->
@@ -2265,7 +2265,7 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
     if (!banner) return;
     const short = ca.length > 12 ? `${ca.slice(0, 6)}…${ca.slice(-6)}` : ca;
     banner.innerHTML =
-      `<span class="ca-label">$OVYNS contract (Solana):</span>` +
+      `<span class="ca-label">$OOBLU contract (Solana):</span>` +
       `<code id="ca-code">${ca}</code>` +
       `<button type="button" onclick="navigator.clipboard.writeText('${ca}');var o=this.textContent;this.textContent='copied';setTimeout(()=>{this.textContent=o},1500);">copy</button>`;
   }
@@ -2690,7 +2690,7 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
       renderSurprisesTable(inf);
       updateCABanner(CONFIG.ca, market);
     } catch (e) {
-      console.warn('OVYNS live mode failed:', e);
+      console.warn('OOBLU live mode failed:', e);
     }
   }
 
@@ -2699,7 +2699,7 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
   for (let i=0;i<100;i++) demo.closes.push(0.0042 * (1 + .08*Math.sin(i*.14) + .025*Math.cos(i*.53)));
   const toolbar = document.createElement('div');
   toolbar.className = 'demo-toolbar';
-  toolbar.innerHTML = '<span><i class="demo-dot"></i> OVYNS · DEMO DATA</span><span id="demo-price"></span><span id="demo-status" class="demo-status"></span>';
+  toolbar.innerHTML = '<span><i class="demo-dot"></i> OOBLU · DEMO DATA</span><span id="demo-price"></span><span id="demo-status" class="demo-status"></span>';
   document.querySelector('.ca-banner').after(toolbar);
   function tickDemo(){
     if(CONFIG.ca || demo.paused || document.hidden)return;
@@ -2734,7 +2734,7 @@ declare_id!(<span class="s">"JayneSLogicScienceProgRamAddRess111111111111"</span
 (()=>{
  const c=document.getElementById('ovyns-fx'),ctx=c.getContext('2d'),btn=document.getElementById('fx-toggle');
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');let enabled=!reduced.matches,w=0,h=0,dpr=1,last=0,elapsed=0,raf=0;
- const pointer={x:-1000,y:-1000};const words=['0101','P(H|E)','0x7F','BAYES','0110','λ = 0.98','OVYNS','Σ p = 1','POSTERIOR','>> UPDATE','1010','ENTROPY'];let columns=[];
+ const pointer={x:-1000,y:-1000};const words=['0101','P(H|E)','0x7F','BAYES','0110','λ = 0.98','OOBLU','Σ p = 1','POSTERIOR','>> UPDATE','1010','ENTROPY'];let columns=[];
  function resize(){w=innerWidth;h=innerHeight;dpr=Math.min(devicePixelRatio||1,1.5);c.width=Math.round(w*dpr);c.height=Math.round(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);columns=Array.from({length:Math.min(32,Math.ceil(w/65))},(_,i)=>({x:i*65+12,y:Math.random()*h,speed:15+Math.random()*24,offset:i%words.length}));draw(0);}
  function draw(dt){ctx.clearRect(0,0,w,h);elapsed+=dt;
  ctx.lineWidth=.6;ctx.strokeStyle='rgba(255,210,60,.055)';const grid=68;
